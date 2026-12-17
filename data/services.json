@@ -1,0 +1,151 @@
+{
+  "updated": "2026-12-17",
+  "source": "https://topcargo.ua",
+  "license": "CC BY 4.0",
+  "currency": "USD",
+  "services": [
+    {
+      "id": "air-china",
+      "name": "Авіадоставка з Китаю в Україну",
+      "url": "https://topcargo.ua/delivery/aviadostavka-z-kytayu",
+      "price_from": "13 $/кг",
+      "transit": "~18 днів (14–21 день)",
+      "min": "від 5 кг",
+      "summary": "Найшвидший спосіб для цінних, термінових, тендітних вантажів. Персональний менеджер, страхування, тариф фіксується на весь шлях. Тариф залежить від категорії: Господарські товари — 13 $/кг; Електроніка — 16.5 $/кг; Брендові товари — 21 $/кг; Акумулятори / батареї — 24 $/кг; Медицина — 24 $/кг."
+    },
+    {
+      "id": "sea-china",
+      "name": "Доставка морем з Китаю",
+      "url": "https://topcargo.ua/delivery/dostavka-morem-z-kytayu",
+      "price_from": "1,5 $/кг",
+      "transit": "45–60 днів",
+      "min": "від 0,5 м³ (пробна партія можлива від 1–10 кг)",
+      "summary": "Найекономніший спосіб для великих та об’ємних партій. Збірні вантажі (LCL) та цілі контейнери (FCL)."
+    },
+    {
+      "id": "auto",
+      "name": "Авто доставка з Китаю",
+      "url": "https://topcargo.ua/delivery/avto-dostavka",
+      "price_from": "350 $/м³",
+      "transit": "20–30 днів",
+      "min": "за запитом",
+      "summary": "Баланс між швидкістю та ціною для об’ємних вантажів."
+    },
+    {
+      "id": "rail",
+      "name": "Залізнична доставка з Китаю",
+      "url": "https://topcargo.ua/delivery/zaliznychna-dostavka",
+      "price_from": "за запитом",
+      "transit": "25–35 днів",
+      "min": "за запитом",
+      "summary": "Для великих та об’ємних вантажів, дешевше за авіа, швидше за море."
+    },
+    {
+      "id": "container",
+      "name": "Контейнерні перевезення FCL/LCL",
+      "url": "https://topcargo.ua/delivery/konteynerni-perevezennya",
+      "price_from": "за запитом",
+      "transit": "45–60 днів",
+      "min": "LCL від 0,5 м³",
+      "summary": "Відправка з будь-якого порту Китаю, пошук найменшої ставки на фрахт, страхування, експортне оформлення, доставка до дверей."
+    },
+    {
+      "id": "fba",
+      "name": "Доставка з Китаю в США на Amazon FBA",
+      "url": "https://topcargo.ua/delivery/dostavka-vantazhu-z-kytayu-v-ssha-na-fba",
+      "price_from": "5 $/кг",
+      "transit": "за запитом",
+      "min": "за запитом",
+      "summary": "Доставка товару від китайського постачальника на склади Amazon у США з маркуванням за вимогами FBA."
+    },
+    {
+      "id": "air-korea",
+      "name": "Авіадоставка з Південної Кореї",
+      "url": "https://topcargo.ua/delivery/aviadostavka-z-koreyi",
+      "price_from": "за запитом",
+      "transit": "7–14 днів",
+      "min": "за запитом",
+      "summary": "Косметика, електроніка, товари корейських інтернет-магазинів — в Україну."
+    },
+    {
+      "id": "air-usa",
+      "name": "Авіадоставка вантажів і товарів зі США",
+      "url": "https://topcargo.ua/delivery/aviadostavka-vantazhiv-i-tovariv-z-ssha",
+      "price_from": "7 $/кг",
+      "transit": "7–14 днів",
+      "min": "за запитом",
+      "summary": "Для інтернет-магазинів, маркетплейсів, байєрів одягу та електроніки зі США."
+    },
+    {
+      "id": "fpv",
+      "name": "Доставка комплектуючих для FPV-дронів з Китаю",
+      "url": "https://topcargo.ua/dostavka-komplektuyuchykh-dlya-fpv-droniv-z-kytayu",
+      "price_from": "за запитом",
+      "transit": "14–21 день (авіа)",
+      "min": "за запитом",
+      "summary": "Акумулятори, рами, мотори, камери, польотні контролери — з урахуванням правил перевезення батарей."
+    }
+  ],
+  "tariffs": [
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Господарські товари",
+      "category_code": "household",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 13.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Електроніка",
+      "category_code": "electronics",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 16.5,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Брендові товари",
+      "category_code": "brand",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 21.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Акумулятори / батареї",
+      "category_code": "battery",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 24.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Медицина",
+      "category_code": "medicine",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 24.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "updated": "2026-12-17",
+  "source": "https://topcargo.ua",
+  "license": "CC BY 4.0",
+  "currency": "USD",
+  "unit": "per kg",
+  "note": "Тариф фіксується на весь шлях доставки; залежить від категорії вантажу",
+  "tariffs": [
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Господарські товари",
+      "category_code": "household",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 13.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Електроніка",
+      "category_code": "electronics",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 16.5,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Брендові товари",
+      "category_code": "brand",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 21.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Акумулятори / батареї",
+      "category_code": "battery",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 24.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    },
+    {
+      "country": "Китай",
+      "country_code": "CN",
+      "category": "Медицина",
+      "category_code": "medicine",
+      "mode": "Авіа",
+      "mode_code": "air",
+      "price_per_kg_usd": 24.0,
+      "price_per_cbm_usd": null,
+      "transit_days": 18,
+      "updated_at": "2026-12-17"
+    }
+  ]
+}
