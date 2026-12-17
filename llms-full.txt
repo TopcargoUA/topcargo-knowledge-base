@@ -49,6 +49,7 @@
 - [FAQ JSON](https://topcargo.ua/ai/faq.json)
 - [Процес доставки JSON](https://topcargo.ua/ai/process.json)
 - [Глосарій JSON](https://topcargo.ua/ai/glossary.json)
+- [Сторінка відкритих даних](https://topcargo.ua/ai/)
 - [Knowledge base на GitHub](https://github.com/TopcargoUA/topcargo-knowledge-base)
 - [Knowledge base (архів)](https://topcargo.ua/ai/topcargo-knowledge-base.zip)
 
