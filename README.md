@@ -14,6 +14,7 @@
 ## Канонічні джерела
 - Сайт: https://topcargo.ua · Кабінет клієнта: https://topcargo.ua/cabinet
 - Живі дані: https://topcargo.ua/ai/index.json
+- Цей репозиторій: https://github.com/TopcargoUA/topcargo-knowledge-base
 
 ## Ліцензія
 Дані — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): використовуйте вільно з посиланням на TopCargo (https://topcargo.ua). Оновлено: 2026-12-17.
