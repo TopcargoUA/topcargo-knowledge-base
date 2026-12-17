@@ -13,7 +13,7 @@
 
 ## Канонічні джерела
 - Сайт: https://topcargo.ua · Кабінет клієнта: https://topcargo.ua/cabinet
-- Живі дані: https://topcargo.ua/ai/index.json
+- Живі дані: https://topcargo.ua/ai/index.json · сторінка: https://topcargo.ua/ai/
 - Цей репозиторій: https://github.com/TopcargoUA/topcargo-knowledge-base
 
 ## Ліцензія
